@@ -198,10 +198,11 @@ Transforms the query through the full pipeline and returns the closest matching 
 
 ---
 
-## Course Information
+## 👥 Team Project
+This project was collaboratively developed by:
+- Aman Yadav
+- Hariom Jangir
+- Dhruv Yadav
 
-**Course:** Pattern Recognition and Machine Learning (PRML)  
-**Course Code:** CSL2050 — S2026  
-**Instructor:** Avinash Sharma  
-**Notebook:** `Prml_Project.ipynb`  
-**Dataset:** `ml_recipes.csv`
+Original Repository:
+https://github.com/Hariom-Jangir/ml-project
